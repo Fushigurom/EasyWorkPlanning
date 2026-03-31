@@ -4,6 +4,8 @@ Application Android native développée en Java permettant de consulter
 son planning de travail Easy@Work directement depuis l'écran d'accueil 
 du téléphone sous forme de widget.
 
+![Screenshot_2026-04-01-00-25-49-005_com miui home-edit](https://github.com/user-attachments/assets/c99cad89-381d-4ffc-97c0-7fb8ea11146e)
+
 ## Fonctionnalités
 
 - Connexion au site Easy@Work via WebView intégrée
